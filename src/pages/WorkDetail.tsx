@@ -148,7 +148,7 @@ export default function WorkDetail() {
               <div className="rounded-2xl border border-border bg-card p-6">
                 <h3 className="font-semibold mb-4 flex items-center gap-2">
                   <Layers size={16} className="text-primary" aria-hidden="true" />
-                  Tech Stack
+                  {item.category === "AI & Application Security" ? "Assessment Focus" : "Tech Stack"}
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {item.stack.map((tech) => (

@@ -24,6 +24,10 @@ const glassCard =
 const glassHover =
   "transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_48px_rgba(0,0,0,0.14)] hover:ring-primary/30 hover:border-primary/25 dark:hover:shadow-[0_20px_48px_rgba(0,0,0,0.4)] dark:hover:ring-primary/40";
 
+function getStackLabel(item: WorkItem) {
+  return item.category === "AI & Application Security" ? "Assessment Focus" : "Tech Stack";
+}
+
 function ProjectImage({ item }: { item: WorkItem }) {
   const [imageFailed, setImageFailed] = useState(false);
 
@@ -111,7 +115,7 @@ function ExpandableWorkCard({ item }: { item: WorkItem }) {
             </p>
 
             {/* Stack chips */}
-            <div className="mt-4 flex flex-wrap gap-1.5" aria-label="Technology stack">
+            <div className="mt-4 flex flex-wrap gap-1.5" aria-label={getStackLabel(item)}>
               {item.stack.map((tech) => (
                 <span
                   key={tech}
@@ -177,7 +181,7 @@ function ExpandableWorkCard({ item }: { item: WorkItem }) {
               {/* Stack */}
               <div className="mt-6">
                 <p className="mb-2.5 text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500">
-                  Tech Stack
+                  {getStackLabel(item)}
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {item.stack.map((tech) => (
@@ -229,7 +233,7 @@ export function WorkCard({ item, variant = "full" }: WorkCardProps) {
           </p>
 
           {variant === "full" && (
-            <div className="mt-4 flex flex-wrap gap-1.5" aria-label="Technology stack">
+            <div className="mt-4 flex flex-wrap gap-1.5" aria-label={getStackLabel(item)}>
               {item.stack.map((tech) => (
                 <span
                   key={tech}

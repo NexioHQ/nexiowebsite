@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="40" x2="1460" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10213C"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#192D49"/>
+      <stop offset="1" stop-color="#12233A"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="1120" y1="176" x2="1378" y2="596" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#93C5FD" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1274" cy="382" r="340" fill="#2563EB" fill-opacity=".08"/>
+
+  <text x="112" y="130" fill="#93C5FD" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">DATA PROTECTION  /  SRI LANKA</text>
+  <text x="108" y="232" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="66" font-weight="700">Personal data.</text>
+  <text x="108" y="310" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="66" font-weight="700">Handled with care.</text>
+  <text x="112" y="366" fill="#AFC2DF" font-family="Arial, sans-serif" font-size="22">A plain-language guide to key PDPA provisions</text>
+
+  <rect x="112" y="430" width="506" height="74" rx="18" fill="#142B49" stroke="#36557A"/>
+  <circle cx="150" cy="467" r="9" fill="#34D399"/>
+  <text x="176" y="461" fill="#DBEAFE" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">KEY PROVISIONS START</text>
+  <text x="176" y="486" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="22" font-weight="700">01 JANUARY 2027</text>
+
+  <rect x="112" y="538" width="506" height="128" rx="18" fill="url(#panel)" stroke="#334B68"/>
+  <text x="144" y="579" fill="#91A8C6" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">THE COMMENCEMENT NOTICE NAMES</text>
+  <rect x="144" y="601" width="155" height="38" rx="19" fill="#1C3A5D"/>
+  <text x="221" y="626" text-anchor="middle" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="14" font-weight="700">SECTIONS 2 &amp; 3</text>
+  <rect x="312" y="601" width="115" height="38" rx="19" fill="#1C3A5D"/>
+  <text x="369" y="626" text-anchor="middle" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="14" font-weight="700">PART I</text>
+  <rect x="440" y="601" width="146" height="38" rx="19" fill="#1C3A5D"/>
+  <text x="513" y="626" text-anchor="middle" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="14" font-weight="700">PART III</text>
+
+  <path d="M1042 220L1254 142L1466 220V369C1466 511 1378 625 1254 681C1130 625 1042 511 1042 369V220Z" fill="url(#shield)" fill-opacity=".13" stroke="#60A5FA" stroke-opacity=".65" stroke-width="3"/>
+  <path d="M1092 250L1254 190L1416 250V368C1416 482 1349 572 1254 620C1159 572 1092 482 1092 368V250Z" fill="#102442" stroke="#60A5FA" stroke-opacity=".38" stroke-width="2"/>
+  <rect x="1172" y="347" width="164" height="132" rx="20" fill="#1B4F83" stroke="#93C5FD" stroke-opacity=".65" stroke-width="3"/>
+  <path d="M1208 347V316C1208 290 1228 270 1254 270C1280 270 1300 290 1300 316V347" stroke="#BFDBFE" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="1254" cy="403" r="13" fill="#DBEAFE"/>
+  <path d="M1254 416V441" stroke="#DBEAFE" stroke-width="11" stroke-linecap="round"/>
+  <path d="M1102 728H1406" stroke="#60A5FA" stroke-opacity=".34" stroke-width="2"/>
+  <circle cx="1102" cy="728" r="6" fill="#60A5FA"/>
+  <circle cx="1406" cy="728" r="6" fill="#60A5FA"/>
+  <text x="112" y="790" fill="#8298B8" font-family="Arial, sans-serif" font-size="15">Understand the rules. Know your data. Protect the people behind it.</text>
+</svg>

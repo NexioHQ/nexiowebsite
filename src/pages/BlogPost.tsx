@@ -8,6 +8,7 @@ import { articleSchema, webPageSchema } from "@/lib/schema";
 import { Calendar, Clock, ArrowLeft, ArrowRight } from "lucide-react";
 import { Link, useRoute } from "wouter";
 import { CTASection } from "@/components/CTASection";
+import { Button } from "@/components/ui/button";
 
 function getPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
@@ -134,6 +135,16 @@ export default function BlogPost() {
               className="prose prose-lg dark:prose-invert max-w-none"
             >
               <p className="text-xl text-muted-foreground leading-relaxed mb-8">{post.excerpt}</p>
+              {post.sections?.map((section) => (
+                <section key={section.heading} className="mb-10">
+                  <h2 className="text-2xl font-bold tracking-tight mb-4">{section.heading}</h2>
+                  {section.paragraphs.map((paragraph, i) => (
+                    <p key={i} className="leading-relaxed text-foreground/80 mb-6">
+                      {paragraph}
+                    </p>
+                  ))}
+                </section>
+              ))}
               {post.content.map((paragraph, i) => (
                 <p
                   key={i}
@@ -146,9 +157,47 @@ export default function BlogPost() {
                   {paragraph}
                 </p>
               ))}
+              {post.sources && (
+                <section className="mt-12 border-t border-border pt-8" aria-labelledby="article-sources">
+                  <h2 id="article-sources" className="text-2xl font-bold tracking-tight mb-4">
+                    Official sources and further reading
+                  </h2>
+                  <ul className="list-disc space-y-2 pl-6">
+                    {post.sources.map((source) => (
+                      <li key={source.url}>
+                        <a
+                          href={source.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-primary underline underline-offset-4 hover:text-primary/80"
+                        >
+                          {source.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
             </motion.article>
           </div>
         </section>
+
+        {post.cta && (
+          <section className="pb-16">
+            <div className="mx-auto max-w-4xl px-6">
+              <div className="rounded-2xl border border-primary/15 bg-primary/5 p-7 sm:p-9">
+                <h2 className="text-2xl font-bold tracking-tight mb-3">{post.cta.heading}</h2>
+                <p className="text-muted-foreground leading-relaxed mb-6">{post.cta.text}</p>
+                <Button asChild size="lg" className="group rounded-full">
+                  <Link href={post.cta.href}>
+                    {post.cta.label}
+                    <ArrowRight size={17} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
+                  </Link>
+                </Button>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Related Posts (Internal Linking) */}
         <section className="py-16 bg-gray-50/70 dark:bg-card/20">

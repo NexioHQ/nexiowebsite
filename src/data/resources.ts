@@ -7,6 +7,20 @@ export interface BlogPost {
   readTime: string;
   content: string[];
   keywords: string[];
+  sections?: {
+    heading: string;
+    paragraphs: string[];
+  }[];
+  sources?: {
+    title: string;
+    url: string;
+  }[];
+  cta?: {
+    heading: string;
+    text: string;
+    label: string;
+    href: string;
+  };
 }
 
 export const blogPosts: BlogPost[] = [
@@ -36,29 +50,94 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    title: "Edge Cloud and Multi-Cloud Strategies, the 2026 Landscape",
+    title: "Sri Lanka's PDPA: A Simple Guide to the Changes on 1 January 2027",
     excerpt:
-      "As workloads move closer to the user, learn how edge computing and multi-cloud architecture are reshaping performance, resilience, and cost efficiency.",
-    slug: "edge-cloud-multi-cloud-2026",
-    date: "2026-11-05",
-    image:
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85",
-    readTime: "6 min read",
+      "Sections 2 and 3, Part I, and Part III of Sri Lanka's Personal Data Protection Act are scheduled to take effect on 1 January 2027. Here is what that means, who should prepare, and what the commencement notice does not include.",
+    slug: "sri-lanka-pdpa-guide-2027",
+    date: "2026-12-03",
+    image: "/assets/sri-lanka-data-protection.svg",
+    readTime: "7 min read",
     keywords: [
-      "cloud computing",
-      "multi-cloud strategy",
-      "edge computing",
-      "cloud migration",
-      "hybrid cloud",
-      "cloud infrastructure",
+      "Sri Lanka PDPA",
+      "Personal Data Protection Act",
+      "data protection Sri Lanka",
+      "PDPA 2027",
+      "personal data",
+      "data controller",
+      "data processor",
     ],
-    content: [
-      "The cloud of 2026 is no longer a single, centralised data centre. It is a distributed fabric that spans hyperscaler regions, edge locations, and on-premise environments, chosen deliberately to put compute as close to the user as possible. For businesses thinking about Cloud Solutions, understanding this landscape is the difference between a smooth, fast experience and one riddled with latency.",
-      "Edge computing is the biggest driver of this change. By processing data near the source, whether that is a retail storefront, a factory floor, or a mobile app user, organisations can cut latency dramatically and improve reliability even when central connectivity is interrupted. This is especially valuable for real-time applications like IoT, video, and interactive experiences.",
-      "At the same time, multi-cloud strategy has moved from a talking point to a practical discipline. Running across AWS, Azure, and Google Cloud gives you the flexibility to choose the best service for each workload and avoid being locked into a single vendor's pricing or roadmap. But it also brings real challenges around security, governance, and cost management.",
-      "A thoughtful multi-cloud approach is not about using every cloud equally. It is about intention, matching each workload to the environment where it thrives, standardising on infrastructure-as-code so everything is reproducible, and putting firm guardrails in place to control spend and identity.",
-      "Nexio Global's cloud architects help organisations design exactly this kind of architecture, vendor-neutral, migration-ready, and optimised for both performance and cost. Whether you are migrating from on-premise or optimising an existing environment, the goal is resilience without the headache.",
+    content: [],
+    sections: [
+
+      {
+        heading: "What is the PDPA?",
+        paragraphs: [
+          "The Personal Data Protection Act is Sri Lanka's law about how personal information is collected, used, stored, and shared. Personal data means information that can identify a person, such as a name, phone number, identity number, location, or health information.",
+          "The Act uses two useful terms. A controller is the person or organisation that decides why and how personal data is used. A processor is a service provider that handles the data for a controller, such as a company hosting an app or managing payroll.",
+        ],
+      },
+      {
+        heading: "Who could be affected?",
+        paragraphs: [
+          "Organisations that handle people's information may need to prepare. This can include businesses, schools, clinics, employers, charities, banks, online shops, and public bodies. A small organisation is not automatically outside the law just because it is small.",
+          "The Act can also cover an organisation outside Sri Lanka if it offers goods or services to people in Sri Lanka or specifically monitors their behaviour here. The exact scope depends on the facts and on the Act's exclusions. Personal information handled by an individual purely for personal or household activities is treated differently.",
+          "A business can be both a controller and a processor for different activities. For example, a clinic may decide how patient records are used, while a cloud provider stores those records on the clinic's instructions.",
+        ],
+      },
+      {
+        heading: "What will organisations need to do?",
+        paragraphs: [
+          "Part I sets rules for handling data. In simple terms, collect information for a clear and lawful reason, use it for that reason, and do not collect more than you need. Keep it accurate, do not keep identifiable data longer than needed, explain your practices clearly, and protect the information from unauthorised access, loss, or damage. Consent is one possible legal basis, but it is not the only one.",
+          "Part III sets responsibilities for controllers and processors. Organisations should know which suppliers handle personal data, agree in writing how those suppliers may use it, and make sure appropriate safeguards are in place. Depending on the type and risk of processing, the Act also includes duties such as appointing a Data Protection Officer, assessing privacy risks, responding to data incidents, and meeting rules for sending data overseas. Some of these duties apply only when specific conditions are met, and details may depend on Authority rules.",
+        ],
+      },
+      {
+        heading: "What might people notice?",
+        paragraphs: [
+          "People should see clearer explanations about what information an organisation collects and why. They should also expect organisations to take better care of that information and to avoid keeping it without a good reason.",
+          "The 1 January notice does not bring Part II into force. That means people should not be told that all the formal access, correction, deletion, or objection rights in Part II begin on that date because of this notice. Check for later commencement orders, and remember that other laws may provide protections too.",
+        ],
+      },
+      {
+        heading: "What should an organisation do now?",
+        paragraphs: [
+          "Start with a simple inventory: what personal data do you hold, where did it come from, why do you use it, who can see it, and which suppliers receive it? Identify who is acting as controller and who is acting as processor for each activity.",
+          "Next, check that each use has a lawful reason. Review privacy notices, staff access, retention and deletion practices, security controls, supplier agreements, and any overseas data transfers. Prepare a plan for handling a data incident and requests or complaints. Check whether a Data Protection Officer or a privacy impact assessment is required for your activities, train staff, and keep a record of the steps you take.",
+          "Do not wait for a perfect programme. Assign an owner, fix the highest-risk gaps first, and follow updates from Sri Lanka's Data Protection Authority and the Government Gazette.",
+        ],
+      },
+      {
+        heading: "What are the consequences of getting it wrong?",
+        paragraphs: [
+          "A failure to protect personal data can hurt the people involved and create recovery costs, lost customer trust, and disruption for an organisation. Once the relevant duties apply, a complaint or incident may also draw regulatory attention and require an organisation to address problems under the powers that apply.",
+          "Be careful with claims about fines. The 1 January commencement notice does not name Part VII, which contains the Act's penalty provisions. Do not assume a particular PDPA administrative fine starts on that date unless a later official order says so. Other laws, contracts, or industry rules may still have consequences, depending on the situation.",
+        ],
+      },
     ],
+    sources: [
+      {
+        title: "Gazette Extraordinary No. 2498/16, commencement order",
+        url: "https://www.dpa.gov.lk/Gazet/2498-16_E.pdf",
+      },
+      {
+        title: "Personal Data Protection Act, No. 9 of 2022 (English text)",
+        url: "https://dpa.gov.lk/documents/2024-04-30/Data%20Protection%20Act%20SL%20-%20English.pdf",
+      },
+      {
+        title: "Personal Data Protection (Amendment) Act, No. 22 of 2025",
+        url: "https://www.dpa.gov.lk/acts/22-2025_E_251104_201549%20(1).pdf",
+      },
+      {
+        title: "Data Protection Authority guidelines and updates",
+        url: "https://www.dpa.gov.lk/guidelines.php",
+      },
+    ],
+    cta: {
+      heading: "Need help protecting personal data?",
+      text: "Our Cyber Security team can help review your applications, safeguards, and incident response plans.",
+      label: "Explore Cyber Security Services",
+      href: "/cyber-security",
+    },
   },
   {
     title: "Zero Trust in Practice, 2026 Security Trends and Implementation",

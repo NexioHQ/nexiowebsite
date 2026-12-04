@@ -40,7 +40,13 @@ export function FeaturedWork() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: i * 0.12 }}
             >
-              <WorkCard item={item} variant="compact" />
+              <Link
+                href={`/resources#work-${item.slug}`}
+                className="block h-full rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                aria-label={`View ${item.title} in Our Work`}
+              >
+                <WorkCard item={item} variant="compact" />
+              </Link>
             </motion.div>
           ))}
         </div>

@@ -194,72 +194,36 @@ function FeaturedAssessment({ onRequest }: { onRequest: () => void }) {
 /*  What we look for                                                           */
 /* -------------------------------------------------------------------------- */
 
-const ASSESSMENT_AREAS: { icon: LucideIcon; title: string; items: string[] }[] = [
+const ASSESSMENT_AREAS: { icon: LucideIcon; title: string; summary: string }[] = [
   {
     icon: LockKeyhole,
     title: "Authentication & Access Control",
-    items: [
-      "Authentication weaknesses",
-      "Broken access control",
-      "Privilege escalation",
-      "Unauthorized account access",
-      "Session security",
-    ],
+    summary: "Login, permissions, sessions, and unauthorized access to accounts or data.",
   },
   {
     icon: ShieldCheck,
     title: "Application Security",
-    items: [
-      "Input validation",
-      "Injection vulnerabilities",
-      "Business logic flaws",
-      "Insecure functionality",
-      "Sensitive information exposure",
-    ],
+    summary: "Input handling, common vulnerabilities, business logic, and data exposure.",
   },
   {
     icon: Braces,
     title: "API Security",
-    items: [
-      "API authorization",
-      "Authentication controls",
-      "Excessive data exposure",
-      "Endpoint security",
-      "Access control",
-    ],
+    summary: "Endpoint access, authentication, authorization, and data returned by APIs.",
   },
   {
     icon: Settings2,
     title: "Secrets & Configuration",
-    items: [
-      "Exposed API keys",
-      "Hardcoded credentials",
-      "Environment configuration",
-      "Security headers",
-      "CORS configuration",
-    ],
+    summary: "Exposed credentials, risky settings, security headers, and cross-origin access.",
   },
   {
     icon: ScanEye,
     title: "Database & Data Security",
-    items: [
-      "Database access controls",
-      "Storage permissions",
-      "Sensitive data exposure",
-      "Excessive privileges",
-      "Data access boundaries",
-    ],
+    summary: "Data access rules, storage permissions, excessive privileges, and separation.",
   },
   {
     icon: GlobeLock,
     title: "Dependencies & Infrastructure",
-    items: [
-      "Vulnerable dependencies",
-      "Misconfigurations",
-      "Deployment security",
-      "Cloud configuration",
-      "External service exposure",
-    ],
+    summary: "Vulnerable libraries, cloud or deployment risks, and exposed services.",
   },
 ];
 
@@ -286,17 +250,9 @@ function WhatWeAssess() {
                 <h3 className="mt-4 text-lg font-semibold leading-snug text-slate-900 dark:text-white">
                   {area.title}
                 </h3>
-                <ul className="mt-5 space-y-2.5 border-t border-slate-100 pt-5 dark:border-white/10">
-                  {area.items.map((item) => (
-                    <li
-                      key={item}
-                      className="flex items-start gap-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
-                    >
-                      <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-blue-400" aria-hidden="true" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+                <p className="mt-5 border-t border-slate-100 pt-5 text-sm leading-relaxed text-slate-600 dark:border-white/10 dark:text-slate-400">
+                  {area.summary}
+                </p>
               </div>
             </Reveal>
           ))}

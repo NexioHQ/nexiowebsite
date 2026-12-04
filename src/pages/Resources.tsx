@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -12,6 +13,13 @@ import { useSeo } from "@/lib/seo";
 import { webPageSchema } from "@/lib/schema";
 
 export default function Resources() {
+  useEffect(() => {
+    const targetId = decodeURIComponent(window.location.hash.slice(1));
+    if (!targetId.startsWith("work-")) return;
+
+    document.getElementById(targetId)?.scrollIntoView({ block: "start" });
+  }, []);
+
   useSeo({
     title: "Resources",
     description:
@@ -91,10 +99,11 @@ export default function Resources() {
                     {workItems.map((item, i) => (
                       <motion.div
                         key={item.slug}
+                        id={`work-${item.slug}`}
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: i * 0.08 }}
-                        className="h-full"
+                        className="h-full scroll-mt-24"
                       >
                         <Link href={`/resources/work/${item.slug}`} className="block h-full">
                           <WorkCard item={item} variant="full" />

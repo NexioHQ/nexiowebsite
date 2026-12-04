@@ -23,25 +23,26 @@ export interface WorkItem {
 
 export const workItems: WorkItem[] = [
   {
-    title: "Hotel Website & Portal",
-    slug: "hotel-website-portal",
-    type: "Website",
-    category: "Digital Solutions",
+    title: "Security Assessment for AI Generated Application",
+    slug: "security-assessment-ai-generated-application",
+    type: "Dashboard",
+    category: "AI & Application Security",
     description:
-      "Hotel website & custom booking engine with real-time reservations and payment gateway integration for a hotel based in Nuwara Eliya, Sri Lanka.",
+      "An expert-led security review of AI-generated applications that uncovers vulnerabilities, insecure integrations, and data-protection gaps, with clear, prioritized fixes before launch.",
     longDescription:
-      "A luxury heritage hotel nestled in the misty mountains of Nuwara Eliya, Sri Lanka, needed a digital presence as elegant as the estate itself. We designed and engineered a fully bespoke hotel website with a custom real-time booking engine, interactive room availability calendars, and seamless Stripe payment integration. Guests can browse curated room packages, make instant reservations, and receive automated confirmation emails, all from a stunning, mobile-first interface that reflects the forest retreat's premium character.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Stripe API"],
-    image: "/assets/work/hotel_website.png",
+      "AI-generated applications can introduce security risks through generated code, integrations, authentication, and data handling. Our assessment reviews the application and its configuration, identifies vulnerabilities and data-protection gaps, and provides a prioritized report with practical remediation guidance before launch.",
+    stack: ["AI Security", "Code Review", "Risk Report"],
+    image: "/assets/work/ai-security-assessment.jpg",
     imageAlt:
-      "Luxury resort hotel pool surrounded by tropical greenery",
+      "Illustrative security assessment dashboard showing application code and review areas",
     keywords: [
-      "hotel website design",
-      "booking engine",
-      "web development",
-      "payment gateway integration",
-      "travel technology",
-      "hospitality digital solutions",
+      "AI application security assessment",
+      "AI-generated applications",
+      "AI security review",
+      "application security",
+      "code review",
+      "vulnerability assessment",
+      "security report",
     ],
   },
   {
