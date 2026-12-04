@@ -21,7 +21,7 @@ export default function Contact() {
   useSeo({
     title: "Contact Us",
     description:
-      "Contact Nexio Global to discuss your digital transformation, AI automation, or cybersecurity needs. We typically respond within 24 hours.",
+      "Contact Nexio Global to discuss your digital transformation, AI automation, or cybersecurity needs.",
     path: "/contact",
     schema: [
       contactPageSchema(),
@@ -191,11 +191,6 @@ export default function Contact() {
                       <p className="text-muted-foreground text-sm mb-3">
                         Tell us about your project.
                       </p>
-                      <div className="flex items-center gap-2 bg-primary/10 border border-primary/20 text-primary rounded-xl px-4 py-2.5 mb-7 text-sm font-medium">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="flex-shrink-0"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
-                        We'll get back to you within <span className="font-bold">24 hours</span>
-                      </div>
-
                       <form onSubmit={handleSubmit} noValidate className="space-y-4">
                         <div className="grid md:grid-cols-2 gap-4">
                           <div>
