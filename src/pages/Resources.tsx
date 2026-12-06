@@ -15,7 +15,7 @@ import { webPageSchema } from "@/lib/schema";
 export default function Resources() {
   useEffect(() => {
     const targetId = decodeURIComponent(window.location.hash.slice(1));
-    if (!targetId.startsWith("work-")) return;
+    if (targetId !== "our-work" && !targetId.startsWith("work-")) return;
 
     document.getElementById(targetId)?.scrollIntoView({ block: "start" });
   }, []);
@@ -85,7 +85,7 @@ export default function Resources() {
                 </TabsList>
               </div>
 
-              <TabsContent value="work" className="mt-0">
+              <TabsContent value="work" id="our-work" className="mt-0 scroll-mt-24">
                 <motion.div
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}

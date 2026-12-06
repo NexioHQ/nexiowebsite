@@ -1,7 +1,8 @@
 ﻿import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
-import { Route, Switch, Router as WouterRouter, useLocation } from 'wouter';
+import { WhatsAppFloatButton } from '@/components/WhatsAppFloatButton';
+import { Redirect, Route, Switch, Router as WouterRouter, useLocation } from 'wouter';
 import { ThemeProvider } from '@/components/theme-provider';
 import { lazy, Suspense, useEffect } from 'react';
 import { Loader2 } from 'lucide-react';
@@ -51,6 +52,9 @@ function Router() {
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />
+        <Route path="/projects">
+          <Redirect to="/resources#our-work" />
+        </Route>
         <Route path="/digital-solutions" component={DigitalSolutions} />
         <Route path="/ai-automation" component={AIAutomation} />
         <Route path="/cyber-security" component={Cybersecurity} />
@@ -90,6 +94,7 @@ function App() {
             <ScrollToTop />
             <Router />
           </WouterRouter>
+          <WhatsAppFloatButton />
           <Toaster />
         </TooltipProvider>
       </QueryClientProvider>
