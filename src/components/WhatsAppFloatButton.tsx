@@ -30,23 +30,22 @@ export function WhatsAppFloatButton() {
     };
   }, [location]);
 
-  const shouldShow = location !== "/" || visible;
-
   return (
     <a
-      href="https://api.whatsapp.com/send/?phone=94713900047&text&type=phone_number&app_absent=0"
+      href="https://api.whatsapp.com/send/?phone=94714939193&text&type=phone_number&app_absent=0"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Nexio Global on WhatsApp"
-      title="Chat with us on WhatsApp"
-      aria-hidden={!shouldShow}
-      tabIndex={shouldShow ? 0 : -1}
-      className={`fixed right-5 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-[opacity,transform] duration-300 ease-out hover:scale-105 hover:bg-[#20BD5A] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40 sm:right-7 ${
-        shouldShow ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
+      aria-hidden={!visible}
+      tabIndex={visible ? 0 : -1}
+      className={`group fixed bottom-[calc(1.25rem+env(safe-area-inset-bottom))] right-5 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-[opacity,transform,background-color] duration-300 ease-out hover:scale-105 hover:bg-[#20BD5A] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40 sm:right-7 ${
+        visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
       }`}
-      style={{ bottom: "calc(1.25rem + env(safe-area-inset-bottom))" }}
     >
       <SiWhatsapp size={29} aria-hidden="true" />
+      <span className="pointer-events-none absolute right-full mr-3 whitespace-nowrap rounded-lg bg-slate-900 px-3 py-2 text-sm font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100">
+        Chat with us
+      </span>
     </a>
   );
 }

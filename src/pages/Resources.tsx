@@ -43,29 +43,8 @@ export default function Resources() {
     <div className="min-h-screen bg-background text-foreground font-sans">
       <Navbar />
       <main id="main-content">
-        {/* Hero */}
-        <section className="pt-32 pb-16 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-emerald-500/5" />
-          <div className="max-w-7xl mx-auto px-6 relative">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="text-center max-w-3xl mx-auto"
-            >
-              <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6">
-                <span className="text-primary">Resources</span>
-              </h1>
-              <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
-                Explore the products we craft and the insights we share. Stay ahead with the
-                latest in technology, engineering, and digital strategy.
-              </p>
-            </motion.div>
-          </div>
-        </section>
-
         {/* Tabs */}
-        <section className="pb-24">
+        <section className="pt-32 pb-24">
           <div className="mx-auto max-w-7xl px-5 sm:px-6">
             <Tabs defaultValue="work" className="w-full">
               <div className="mb-12 flex justify-center">
@@ -91,10 +70,6 @@ export default function Resources() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <p className="mx-auto mb-10 max-w-xl text-center text-sm text-muted-foreground">
-                    A selection of product experiences designed and engineered by our team across
-                    web, mobile, cloud, and AI.
-                  </p>
                   <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                     {workItems.map((item, i) => (
                       <motion.div

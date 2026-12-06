@@ -30,7 +30,7 @@ export function organizationSchema() {
     },
     sameAs: [
       "https://www.linkedin.com/company/nexioglobal",
-      "https://www.facebook.com/nexiogbl",
+      "https://www.facebook.com/nexioglobl/",
       "https://www.instagram.com/nexiogbl",
     ],
   };
@@ -161,7 +161,7 @@ export function localBusinessSchema() {
     ],
     sameAs: [
       "https://www.linkedin.com/company/nexioglobal",
-      "https://www.facebook.com/nexiogbl",
+      "https://www.facebook.com/nexioglobl/",
       "https://www.instagram.com/nexiogbl",
     ],
   };

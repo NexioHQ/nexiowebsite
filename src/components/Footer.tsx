@@ -49,7 +49,7 @@ export function Footer() {
               <a href="https://www.linkedin.com/company/nexioglobal" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-9 h-9 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
                 <Linkedin size={16} />
               </a>
-              <a href="https://www.facebook.com/nexiogbl" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-9 h-9 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
+              <a href="https://www.facebook.com/nexioglobl/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-9 h-9 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
                 <Facebook size={16} />
               </a>
               <a href="https://www.instagram.com/nexiogbl?igsh=MTJnZTE5bmhtaWZ1bg%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-9 h-9 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">

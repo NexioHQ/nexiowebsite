@@ -93,8 +93,8 @@ function App() {
           <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
             <ScrollToTop />
             <Router />
+            <WhatsAppFloatButton />
           </WouterRouter>
-          <WhatsAppFloatButton />
           <Toaster />
         </TooltipProvider>
       </QueryClientProvider>
