@@ -1,73 +1,37 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Quote, Star, ChevronLeft, ChevronRight } from "lucide-react";
+import { Quote, ChevronLeft, ChevronRight } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Chamara Perera",
-    role: "CTO",
-    company: "Softwave Technologies, Sri Lanka",
-    stars: 5,
+    name: "Kasun Perera",
+    role: "Founder",
+    company: "TechNova Solutions (Pvt) Ltd.",
     quote:
-      "Nexio rebuilt our entire core banking integration layer. The new system is three times faster, handles ten times the transaction volume, and the migration had zero downtime. A truly exceptional team.",
-    avatar: "CP",
+      "Nexio helped us identify security weaknesses in our AI-built application that we hadn't considered. The findings were clearly explained, and the recommendations were practical.",
+    avatar: "KP",
     color: "from-blue-500/20 to-blue-600/5",
     glow: "rgba(59,130,246,0.15)",
   },
   {
-    name: "James Harrington",
-    role: "CTO",
-    company: "Vantage Systems, United Kingdom",
-    stars: 5,
+    name: "Nimali Jayawardena",
+    role: "Director",
+    company: "UrbanNest Properties (Pvt) Ltd.",
     quote:
-      "Nexio completely transformed our cloud infrastructure. The migration was seamless and our costs dropped by 40%. Their team communicates with precision, no fluff, just results.",
-    avatar: "JH",
+      "Nexio transformed our online presence with a clean, modern website. The entire process was smooth, and the final result exceeded our expectations.",
+    avatar: "NJ",
     color: "from-violet-500/20 to-violet-600/5",
     glow: "rgba(139,92,246,0.15)",
   },
   {
-    name: "Dilini Jayawardena",
-    role: "CEO",
-    company: "CloudMark Lanka, Sri Lanka",
-    stars: 5,
+    name: "Amal Wijesinghe",
+    role: "Operations Manager",
+    company: "Prime Auto Lanka",
     quote:
-      "We approached Nexio to digitise our operations and the outcome exceeded our expectations. They understood our local market context and delivered a platform our customers genuinely love.",
-    avatar: "DJ",
+      "Managing customer enquiries is now much easier. The WhatsApp CRM solution has helped us organize conversations and respond to potential customers more efficiently.",
+    avatar: "AW",
     color: "from-cyan-500/20 to-cyan-600/5",
     glow: "rgba(6,182,212,0.15)",
-  },
-  {
-    name: "Sofia Mendes",
-    role: "Head of Operations",
-    company: "Elaris Global, United States",
-    stars: 5,
-    quote:
-      "The AI automation suite Nexio built us eliminated 60% of our manual workflows within the first month. I didn't think ROI like that was possible in such a short timeline.",
-    avatar: "SM",
-    color: "from-emerald-500/20 to-emerald-600/5",
-    glow: "rgba(16,185,129,0.15)",
-  },
-  {
-    name: "Pradeep Gunasekara",
-    role: "Director of Technology",
-    company: "Nexgen Retail, Sri Lanka",
-    stars: 5,
-    quote:
-      "From our e-commerce platform to our warehouse management system, Nexio handled everything with professionalism. They are a strategic partner in every sense of the word.",
-    avatar: "PG",
-    color: "from-amber-400/20 to-amber-500/5",
-    glow: "rgba(251,191,36,0.15)",
-  },
-  {
-    name: "Daniel Okonkwo",
-    role: "CEO",
-    company: "Pinnacle Fintech, Nigeria",
-    stars: 5,
-    quote:
-      "We needed enterprise-grade cybersecurity fast with a regulatory deadline looming. Nexio assessed, remediated, and hardened our entire stack in six weeks. Exceptional execution.",
-    avatar: "DO",
-    color: "from-rose-500/20 to-rose-600/5",
-    glow: "rgba(244,63,94,0.15)",
   },
 ];
 
@@ -88,13 +52,7 @@ function TestimonialCard({ t, i }: { t: typeof testimonials[0]; i: number }) {
         <div className={`absolute -top-5 -left-5 w-24 h-24 bg-gradient-to-br ${t.color} rounded-full blur-2xl pointer-events-none opacity-70`} />
         <div className="absolute inset-0 rounded-2xl pointer-events-none ring-1 ring-inset ring-black/5 dark:ring-white/5" />
 
-        <div className="flex gap-0.5 mb-5 relative z-10">
-          {Array.from({ length: t.stars }).map((_, s) => (
-            <Star key={s} size={12} className="fill-amber-400 text-amber-400" />
-          ))}
-        </div>
-
-        <Quote size={24} className="text-primary/30 mb-3 relative z-10 flex-shrink-0" />
+        <Quote size={24} className="text-primary/30 mb-5 relative z-10 flex-shrink-0" />
 
         <p className="text-foreground/75 text-sm leading-relaxed flex-1 relative z-10">
           "{t.quote}"
